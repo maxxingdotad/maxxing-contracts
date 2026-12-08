@@ -1,0 +1,28 @@
+[
+  {
+    "type": "function",
+    "name": "hasReadyWork",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "work",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "more",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  }
+]

@@ -1,0 +1,14 @@
+forge-std/=lib/forge-std/src/
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+@uniswap/v4-core/=lib/v4-core/
+@uniswap/v4-periphery/=lib/v4-periphery/
+v4-core/=lib/v4-core/src/
+@openzeppelin/uniswap-hooks/=lib/uniswap-hooks/src/
+solmate/=lib/solmate/
+@layerzerolabs/oft-evm/=lib/layerzero/oft-evm/
+@layerzerolabs/oapp-evm/=lib/layerzero/oapp-evm/
+@layerzerolabs/lz-evm-protocol-v2/=lib/layerzero/lz-evm-protocol-v2/
+@layerzerolabs/lz-evm-messagelib-v2/=lib/layerzero/lz-evm-messagelib-v2/
+@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/
+@layerzerolabs/oft-evm-upgradeable/=lib/layerzero/oft-evm-upgradeable/
+@layerzerolabs/oapp-evm-upgradeable/=lib/layerzero/oapp-evm-upgradeable/

@@ -1,0 +1,2029 @@
+[
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "ElectorateTooSmall",
+    "signature": "ElectorateTooSmall()",
+    "selector": "0x32e604ee",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "MarketTooYoung",
+    "signature": "MarketTooYoung()",
+    "selector": "0x91588b87",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "NotCandidate",
+    "signature": "NotCandidate()",
+    "selector": "0x4f32a51b",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "NotEnoughVotes",
+    "signature": "NotEnoughVotes()",
+    "selector": "0x0b7b8dc6",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "NothingToWithdraw",
+    "signature": "NothingToWithdraw()",
+    "selector": "0xd0d04f60",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "NotReady",
+    "signature": "NotReady()",
+    "selector": "0x9488aaa6",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "NotTakeoverMarket",
+    "signature": "NotTakeoverMarket()",
+    "selector": "0xa242c943",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "PoolManagerUnlocked",
+    "signature": "PoolManagerUnlocked()",
+    "selector": "0x0e1475a4",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "ProposerCooldown",
+    "signature": "ProposerCooldown()",
+    "selector": "0x7736a4b6",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "TooManyProposals",
+    "signature": "TooManyProposals()",
+    "selector": "0x188f201e",
+    "inputs": []
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "VotingClosed",
+    "signature": "VotingClosed()",
+    "selector": "0x66b6cb4a",
+    "inputs": []
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "FailedDeployment",
+    "signature": "FailedDeployment()",
+    "selector": "0xb06ebf3d",
+    "inputs": []
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "InsufficientBalance",
+    "signature": "InsufficientBalance(uint256,uint256)",
+    "selector": "0xcf479181",
+    "inputs": [
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "InvalidLock",
+    "signature": "InvalidLock()",
+    "selector": "0x3c42a404",
+    "inputs": []
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  },
+  {
+    "contract": "CreatorLockBox",
+    "source": "CreatorLock",
+    "name": "NativeTransferFailed",
+    "signature": "NativeTransferFailed()",
+    "selector": "0xf4b3b1bc",
+    "inputs": []
+  },
+  {
+    "contract": "CreatorLockBox",
+    "source": "CreatorLock",
+    "name": "ReentrancyGuardReentrantCall",
+    "signature": "ReentrancyGuardReentrantCall()",
+    "selector": "0x3ee5aeb5",
+    "inputs": []
+  },
+  {
+    "contract": "CreatorLockBox",
+    "source": "CreatorLock",
+    "name": "SafeERC20FailedOperation",
+    "signature": "SafeERC20FailedOperation(address)",
+    "selector": "0x5274afe7",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "CreatorLockBox",
+    "source": "CreatorLock",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "InvalidValue",
+    "signature": "InvalidValue()",
+    "selector": "0xaa7feadc",
+    "inputs": []
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "NothingToClaim",
+    "signature": "NothingToClaim()",
+    "selector": "0x969bf728",
+    "inputs": []
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "NotHook",
+    "signature": "NotHook()",
+    "selector": "0xc72cfc38",
+    "inputs": []
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchCurve",
+    "source": "LaunchCurve",
+    "name": "InvalidStartingMarketCap",
+    "signature": "InvalidStartingMarketCap()",
+    "selector": "0x32ff68f3",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "AlreadyConfigured",
+    "signature": "AlreadyConfigured()",
+    "selector": "0x11b61b6a",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "CloneArgumentsTooLong",
+    "signature": "CloneArgumentsTooLong()",
+    "selector": "0x94289054",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "ECDSAInvalidSignature",
+    "signature": "ECDSAInvalidSignature()",
+    "selector": "0xf645eedf",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "ECDSAInvalidSignatureLength",
+    "signature": "ECDSAInvalidSignatureLength(uint256)",
+    "selector": "0xfce698f7",
+    "inputs": [
+      {
+        "name": "length",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "ECDSAInvalidSignatureS",
+    "signature": "ECDSAInvalidSignatureS(bytes32)",
+    "selector": "0xd78bce0c",
+    "inputs": [
+      {
+        "name": "s",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "FailedDeployment",
+    "signature": "FailedDeployment()",
+    "selector": "0xb06ebf3d",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "InsufficientBalance",
+    "signature": "InsufficientBalance(uint256,uint256)",
+    "selector": "0xcf479181",
+    "inputs": [
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "InvalidLaunch",
+    "signature": "InvalidLaunch()",
+    "selector": "0x6de3e846",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "InvalidMetadata",
+    "signature": "InvalidMetadata()",
+    "selector": "0xbcecb64a",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "InvalidPeerSignature",
+    "signature": "InvalidPeerSignature()",
+    "selector": "0x6f47f910",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "InvalidProjectFee",
+    "signature": "InvalidProjectFee()",
+    "selector": "0x2a47dd07",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "LaunchesPaused",
+    "signature": "LaunchesPaused()",
+    "selector": "0x07b3e48e",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "OwnerOnly",
+    "signature": "OwnerOnly()",
+    "selector": "0x596dcdb8",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "QuoteNotAllowed",
+    "signature": "QuoteNotAllowed()",
+    "selector": "0xd500448a",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "ReentrancyGuardReentrantCall",
+    "signature": "ReentrancyGuardReentrantCall()",
+    "selector": "0x3ee5aeb5",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "StartCapMoved",
+    "signature": "StartCapMoved()",
+    "selector": "0x057f0fea",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "StartCapNotStated",
+    "signature": "StartCapNotStated()",
+    "selector": "0xa57baf83",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "WrongLaunchPath",
+    "signature": "WrongLaunchPath()",
+    "selector": "0x44fb711e",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchMath",
+    "source": "LaunchMath",
+    "name": "InvalidLaunchMath",
+    "signature": "InvalidLaunchMath()",
+    "selector": "0xae61c112",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "InvalidValue",
+    "signature": "InvalidValue()",
+    "selector": "0xaa7feadc",
+    "inputs": []
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "AlreadyRegistered",
+    "signature": "AlreadyRegistered()",
+    "selector": "0x3a81d6fc",
+    "inputs": []
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "InvalidMarket",
+    "signature": "InvalidMarket()",
+    "selector": "0x9db8d5b1",
+    "inputs": []
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "NotModule",
+    "signature": "NotModule()",
+    "selector": "0x9ba0c83a",
+    "inputs": []
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "NotRegistrar",
+    "signature": "NotRegistrar()",
+    "selector": "0x2ad95351",
+    "inputs": []
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "AlreadyInitialized",
+    "signature": "AlreadyInitialized()",
+    "selector": "0x0dc149f0",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "ClaimWindowClosed",
+    "signature": "ClaimWindowClosed(uint64)",
+    "selector": "0x7a0191bb",
+    "inputs": [
+      {
+        "name": "deadline",
+        "type": "uint64"
+      }
+    ]
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "InvalidModuleConfig",
+    "signature": "InvalidModuleConfig()",
+    "selector": "0xfde1cdd9",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "InvalidSignature",
+    "signature": "InvalidSignature()",
+    "selector": "0x8baa579f",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "NothingToClaim",
+    "signature": "NothingToClaim()",
+    "selector": "0x969bf728",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "NotHook",
+    "signature": "NotHook()",
+    "selector": "0xc72cfc38",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "NotManager",
+    "signature": "NotManager()",
+    "selector": "0xc0fc8a8a",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "NotMarket",
+    "signature": "NotMarket()",
+    "selector": "0xc4bbea69",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "ReentrancyGuardReentrantCall",
+    "signature": "ReentrancyGuardReentrantCall()",
+    "selector": "0x3ee5aeb5",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "StrategyLocked",
+    "signature": "StrategyLocked()",
+    "selector": "0xb5dab917",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "TakeoverPending",
+    "signature": "TakeoverPending()",
+    "selector": "0x485be575",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "TransferFailed",
+    "signature": "TransferFailed()",
+    "selector": "0x90b8ec18",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "VerificationExpired",
+    "signature": "VerificationExpired()",
+    "selector": "0x1ba07400",
+    "inputs": []
+  },
+  {
+    "contract": "MarketQuoter",
+    "source": "MarketQuoter",
+    "name": "AmountTooLarge",
+    "signature": "AmountTooLarge()",
+    "selector": "0x06250401",
+    "inputs": []
+  },
+  {
+    "contract": "MarketQuoter",
+    "source": "MarketQuoter",
+    "name": "LengthMismatch",
+    "signature": "LengthMismatch()",
+    "selector": "0xff633a38",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ContractURITooLong",
+    "signature": "ContractURITooLong()",
+    "selector": "0x81e753dc",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ECDSAInvalidSignature",
+    "signature": "ECDSAInvalidSignature()",
+    "selector": "0xf645eedf",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ECDSAInvalidSignatureLength",
+    "signature": "ECDSAInvalidSignatureLength(uint256)",
+    "selector": "0xfce698f7",
+    "inputs": [
+      {
+        "name": "length",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ECDSAInvalidSignatureS",
+    "signature": "ECDSAInvalidSignatureS(bytes32)",
+    "selector": "0xd78bce0c",
+    "inputs": [
+      {
+        "name": "s",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC20InsufficientAllowance",
+    "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+    "selector": "0xfb8f41b2",
+    "inputs": [
+      {
+        "name": "spender",
+        "type": "address"
+      },
+      {
+        "name": "allowance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC20InsufficientBalance",
+    "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+    "selector": "0xe450d38c",
+    "inputs": [
+      {
+        "name": "sender",
+        "type": "address"
+      },
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC20InvalidApprover",
+    "signature": "ERC20InvalidApprover(address)",
+    "selector": "0xe602df05",
+    "inputs": [
+      {
+        "name": "approver",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC20InvalidReceiver",
+    "signature": "ERC20InvalidReceiver(address)",
+    "selector": "0xec442f05",
+    "inputs": [
+      {
+        "name": "receiver",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC20InvalidSender",
+    "signature": "ERC20InvalidSender(address)",
+    "selector": "0x96c6fd1e",
+    "inputs": [
+      {
+        "name": "sender",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC20InvalidSpender",
+    "signature": "ERC20InvalidSpender(address)",
+    "selector": "0x94280d62",
+    "inputs": [
+      {
+        "name": "spender",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC2612ExpiredSignature",
+    "signature": "ERC2612ExpiredSignature(uint256)",
+    "selector": "0x62791302",
+    "inputs": [
+      {
+        "name": "deadline",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ERC2612InvalidSigner",
+    "signature": "ERC2612InvalidSigner(address,address)",
+    "selector": "0x4b800e46",
+    "inputs": [
+      {
+        "name": "signer",
+        "type": "address"
+      },
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "InvalidAccountNonce",
+    "signature": "InvalidAccountNonce(address,uint256)",
+    "selector": "0x752d88c0",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      },
+      {
+        "name": "currentNonce",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "InvalidInitialization",
+    "signature": "InvalidInitialization()",
+    "selector": "0xf92ee8a9",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "InvalidStream",
+    "signature": "InvalidStream()",
+    "selector": "0xa0f87d33",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "InvalidValue",
+    "signature": "InvalidValue()",
+    "selector": "0xaa7feadc",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ModuleAlreadySet",
+    "signature": "ModuleAlreadySet()",
+    "selector": "0x30bfcac0",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "NotFactory",
+    "signature": "NotFactory()",
+    "selector": "0x32cc7236",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "NotInitializing",
+    "signature": "NotInitializing()",
+    "selector": "0xd7e6bcf8",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "NotModule",
+    "signature": "NotModule()",
+    "selector": "0x9ba0c83a",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "NotTakeover",
+    "signature": "NotTakeover()",
+    "selector": "0x6d20bd16",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "PayoutTooLarge",
+    "signature": "PayoutTooLarge()",
+    "selector": "0x5bedfebe",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "RewardsAlreadyOn",
+    "signature": "RewardsAlreadyOn()",
+    "selector": "0x7043e77d",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "RewardsNotAvailable",
+    "signature": "RewardsNotAvailable()",
+    "selector": "0x3dae0c07",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "TokensLocked",
+    "signature": "TokensLocked()",
+    "selector": "0xde1af48d",
+    "inputs": []
+  },
+  {
+    "contract": "MarketTokenDeployer",
+    "source": "TokenDeployers",
+    "name": "CloneArgumentsTooLong",
+    "signature": "CloneArgumentsTooLong()",
+    "selector": "0x94289054",
+    "inputs": []
+  },
+  {
+    "contract": "MarketTokenDeployer",
+    "source": "TokenDeployers",
+    "name": "ContractURITooLong",
+    "signature": "ContractURITooLong()",
+    "selector": "0x81e753dc",
+    "inputs": []
+  },
+  {
+    "contract": "MarketTokenDeployer",
+    "source": "TokenDeployers",
+    "name": "Create2EmptyBytecode",
+    "signature": "Create2EmptyBytecode()",
+    "selector": "0x4ca249dc",
+    "inputs": []
+  },
+  {
+    "contract": "MarketTokenDeployer",
+    "source": "TokenDeployers",
+    "name": "FailedDeployment",
+    "signature": "FailedDeployment()",
+    "selector": "0xb06ebf3d",
+    "inputs": []
+  },
+  {
+    "contract": "MarketTokenDeployer",
+    "source": "TokenDeployers",
+    "name": "InsufficientBalance",
+    "signature": "InsufficientBalance(uint256,uint256)",
+    "selector": "0xcf479181",
+    "inputs": [
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "Block0Closed",
+    "signature": "Block0Closed(uint64)",
+    "selector": "0x9d4eb2e6",
+    "inputs": [
+      {
+        "name": "opensAt",
+        "type": "uint64"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "ExactInputOnly",
+    "signature": "ExactInputOnly()",
+    "selector": "0x49f4dcb6",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "GasLimitTooLow",
+    "signature": "GasLimitTooLow()",
+    "selector": "0xed43c3a6",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "HookNotImplemented",
+    "signature": "HookNotImplemented()",
+    "selector": "0x0a85dc29",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "InvalidConfig",
+    "signature": "InvalidConfig()",
+    "selector": "0x35be3ac8",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "InvalidPool",
+    "signature": "InvalidPool()",
+    "selector": "0x2083cd40",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "JobLeftDebt",
+    "signature": "JobLeftDebt()",
+    "selector": "0xc16237c1",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "NotPoolManager",
+    "signature": "NotPoolManager()",
+    "selector": "0xae18210a",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "PartialFill",
+    "signature": "PartialFill()",
+    "selector": "0xd964f528",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "UnknownPool",
+    "signature": "UnknownPool()",
+    "selector": "0xf7139e33",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "BadAccounting",
+    "signature": "BadAccounting()",
+    "selector": "0xe9408af9",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "Expired",
+    "signature": "Expired()",
+    "selector": "0x203d82d8",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "InvalidAmount",
+    "signature": "InvalidAmount()",
+    "selector": "0x2c5211c6",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "InvalidOrder",
+    "signature": "InvalidOrder()",
+    "selector": "0xaf610693",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "InvalidShortString",
+    "signature": "InvalidShortString()",
+    "selector": "0xb3512b0c",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "InvalidValue",
+    "signature": "InvalidValue()",
+    "selector": "0xaa7feadc",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "MinimumOutput",
+    "signature": "MinimumOutput(uint256,uint256)",
+    "selector": "0x0c08b5bc",
+    "inputs": [
+      {
+        "name": "actual",
+        "type": "uint256"
+      },
+      {
+        "name": "minimum",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "NativeTransferFailed",
+    "signature": "NativeTransferFailed()",
+    "selector": "0xf4b3b1bc",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "PartialFill",
+    "signature": "PartialFill()",
+    "selector": "0xd964f528",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "ReentrancyGuardReentrantCall",
+    "signature": "ReentrancyGuardReentrantCall()",
+    "selector": "0x3ee5aeb5",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "SafeERC20FailedOperation",
+    "signature": "SafeERC20FailedOperation(address)",
+    "selector": "0x5274afe7",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "StringTooLong",
+    "signature": "StringTooLong(string)",
+    "selector": "0x305a27a9",
+    "inputs": [
+      {
+        "name": "str",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "TaxedQuote",
+    "signature": "TaxedQuote()",
+    "selector": "0x3707a16b",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "UnknownMarket",
+    "signature": "UnknownMarket()",
+    "selector": "0xd8ac9325",
+    "inputs": []
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "AlreadyConfigured",
+    "signature": "AlreadyConfigured()",
+    "selector": "0x11b61b6a",
+    "inputs": []
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "InvalidValuation",
+    "signature": "InvalidValuation()",
+    "selector": "0x3c75cf38",
+    "inputs": []
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "AmountSDOverflowed",
+    "signature": "AmountSDOverflowed(uint256)",
+    "selector": "0xe2ce9413",
+    "inputs": [
+      {
+        "name": "amountSD",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ContractURITooLong",
+    "signature": "ContractURITooLong()",
+    "selector": "0x81e753dc",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ECDSAInvalidSignature",
+    "signature": "ECDSAInvalidSignature()",
+    "selector": "0xf645eedf",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ECDSAInvalidSignatureLength",
+    "signature": "ECDSAInvalidSignatureLength(uint256)",
+    "selector": "0xfce698f7",
+    "inputs": [
+      {
+        "name": "length",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ECDSAInvalidSignatureS",
+    "signature": "ECDSAInvalidSignatureS(bytes32)",
+    "selector": "0xd78bce0c",
+    "inputs": [
+      {
+        "name": "s",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC20InsufficientAllowance",
+    "signature": "ERC20InsufficientAllowance(address,uint256,uint256)",
+    "selector": "0xfb8f41b2",
+    "inputs": [
+      {
+        "name": "spender",
+        "type": "address"
+      },
+      {
+        "name": "allowance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC20InsufficientBalance",
+    "signature": "ERC20InsufficientBalance(address,uint256,uint256)",
+    "selector": "0xe450d38c",
+    "inputs": [
+      {
+        "name": "sender",
+        "type": "address"
+      },
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC20InvalidApprover",
+    "signature": "ERC20InvalidApprover(address)",
+    "selector": "0xe602df05",
+    "inputs": [
+      {
+        "name": "approver",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC20InvalidReceiver",
+    "signature": "ERC20InvalidReceiver(address)",
+    "selector": "0xec442f05",
+    "inputs": [
+      {
+        "name": "receiver",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC20InvalidSender",
+    "signature": "ERC20InvalidSender(address)",
+    "selector": "0x96c6fd1e",
+    "inputs": [
+      {
+        "name": "sender",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC20InvalidSpender",
+    "signature": "ERC20InvalidSpender(address)",
+    "selector": "0x94280d62",
+    "inputs": [
+      {
+        "name": "spender",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC2612ExpiredSignature",
+    "signature": "ERC2612ExpiredSignature(uint256)",
+    "selector": "0x62791302",
+    "inputs": [
+      {
+        "name": "deadline",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ERC2612InvalidSigner",
+    "signature": "ERC2612InvalidSigner(address,address)",
+    "selector": "0x4b800e46",
+    "inputs": [
+      {
+        "name": "signer",
+        "type": "address"
+      },
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidAccountNonce",
+    "signature": "InvalidAccountNonce(address,uint256)",
+    "selector": "0x752d88c0",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      },
+      {
+        "name": "currentNonce",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidDelegate",
+    "signature": "InvalidDelegate()",
+    "selector": "0xb5863604",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidEndpointCall",
+    "signature": "InvalidEndpointCall()",
+    "selector": "0x0fbdec0a",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidInitialization",
+    "signature": "InvalidInitialization()",
+    "selector": "0xf92ee8a9",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidLocalDecimals",
+    "signature": "InvalidLocalDecimals()",
+    "selector": "0x1e9714b0",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidOptions",
+    "signature": "InvalidOptions(bytes)",
+    "selector": "0x9a6d49cd",
+    "inputs": [
+      {
+        "name": "options",
+        "type": "bytes"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidRecipient",
+    "signature": "InvalidRecipient()",
+    "selector": "0x9c8d2cd2",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidStream",
+    "signature": "InvalidStream()",
+    "selector": "0xa0f87d33",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "InvalidValue",
+    "signature": "InvalidValue()",
+    "selector": "0xaa7feadc",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "LzTokenUnavailable",
+    "signature": "LzTokenUnavailable()",
+    "selector": "0x5373352a",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ModuleAlreadySet",
+    "signature": "ModuleAlreadySet()",
+    "selector": "0x30bfcac0",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "NoPeer",
+    "signature": "NoPeer(uint32)",
+    "selector": "0xf6ff4fb7",
+    "inputs": [
+      {
+        "name": "eid",
+        "type": "uint32"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "NotEnoughNative",
+    "signature": "NotEnoughNative(uint256)",
+    "selector": "0x9f704120",
+    "inputs": [
+      {
+        "name": "msgValue",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "NotFactory",
+    "signature": "NotFactory()",
+    "selector": "0x32cc7236",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "NotInitializing",
+    "signature": "NotInitializing()",
+    "selector": "0xd7e6bcf8",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "NotModule",
+    "signature": "NotModule()",
+    "selector": "0x9ba0c83a",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "NotTakeover",
+    "signature": "NotTakeover()",
+    "selector": "0x6d20bd16",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OnlyEndpoint",
+    "signature": "OnlyEndpoint(address)",
+    "selector": "0x91ac5e4f",
+    "inputs": [
+      {
+        "name": "addr",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OnlyPeer",
+    "signature": "OnlyPeer(uint32,bytes32)",
+    "selector": "0xc26bebcc",
+    "inputs": [
+      {
+        "name": "eid",
+        "type": "uint32"
+      },
+      {
+        "name": "sender",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OnlySelf",
+    "signature": "OnlySelf()",
+    "selector": "0x14d4a4e8",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "PayoutTooLarge",
+    "signature": "PayoutTooLarge()",
+    "selector": "0x5bedfebe",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "RewardsAlreadyOn",
+    "signature": "RewardsAlreadyOn()",
+    "selector": "0x7043e77d",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "RewardsNotAvailable",
+    "signature": "RewardsNotAvailable()",
+    "selector": "0x3dae0c07",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "SafeERC20FailedOperation",
+    "signature": "SafeERC20FailedOperation(address)",
+    "selector": "0x5274afe7",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "SimulationResult",
+    "signature": "SimulationResult(bytes)",
+    "selector": "0x8351eea7",
+    "inputs": [
+      {
+        "name": "result",
+        "type": "bytes"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "SlippageExceeded",
+    "signature": "SlippageExceeded(uint256,uint256)",
+    "selector": "0x71c4efed",
+    "inputs": [
+      {
+        "name": "amountLD",
+        "type": "uint256"
+      },
+      {
+        "name": "minAmountLD",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "SupplyCapReached",
+    "signature": "SupplyCapReached()",
+    "selector": "0xa9b65aba",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "TokensLocked",
+    "signature": "TokensLocked()",
+    "selector": "0xde1af48d",
+    "inputs": []
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "Create2EmptyBytecode",
+    "signature": "Create2EmptyBytecode()",
+    "selector": "0x4ca249dc",
+    "inputs": []
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "Create3EmptyBytecode",
+    "signature": "Create3EmptyBytecode()",
+    "selector": "0xfa7edf27",
+    "inputs": []
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "FailedDeployment",
+    "signature": "FailedDeployment()",
+    "selector": "0xb06ebf3d",
+    "inputs": []
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "InsufficientBalance",
+    "signature": "InsufficientBalance(uint256,uint256)",
+    "selector": "0xcf479181",
+    "inputs": [
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "InvalidConfig",
+    "signature": "InvalidConfig()",
+    "selector": "0x35be3ac8",
+    "inputs": []
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "NotFactory",
+    "signature": "NotFactory()",
+    "selector": "0x32cc7236",
+    "inputs": []
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "AlreadyBound",
+    "signature": "AlreadyBound()",
+    "selector": "0x682a9065",
+    "inputs": []
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "InvalidPassport",
+    "signature": "InvalidPassport()",
+    "selector": "0x2bb74d31",
+    "inputs": []
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "InvalidReferrer",
+    "signature": "InvalidReferrer()",
+    "selector": "0x61104228",
+    "inputs": []
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  },
+  {
+    "contract": "SameAddress",
+    "source": "SameAddress",
+    "name": "Create2EmptyBytecode",
+    "signature": "Create2EmptyBytecode()",
+    "selector": "0x4ca249dc",
+    "inputs": []
+  },
+  {
+    "contract": "SameAddress",
+    "source": "SameAddress",
+    "name": "Create3EmptyBytecode",
+    "signature": "Create3EmptyBytecode()",
+    "selector": "0xfa7edf27",
+    "inputs": []
+  },
+  {
+    "contract": "SameAddress",
+    "source": "SameAddress",
+    "name": "FailedDeployment",
+    "signature": "FailedDeployment()",
+    "selector": "0xb06ebf3d",
+    "inputs": []
+  },
+  {
+    "contract": "SameAddress",
+    "source": "SameAddress",
+    "name": "InsufficientBalance",
+    "signature": "InsufficientBalance(uint256,uint256)",
+    "selector": "0xcf479181",
+    "inputs": [
+      {
+        "name": "balance",
+        "type": "uint256"
+      },
+      {
+        "name": "needed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "contract": "SwapSimulator",
+    "source": "SwapSimulator",
+    "name": "NoOutput",
+    "signature": "NoOutput()",
+    "selector": "0x5a7cfa65",
+    "inputs": []
+  },
+  {
+    "contract": "SwapSimulator",
+    "source": "SwapSimulator",
+    "name": "OnlySelf",
+    "signature": "OnlySelf()",
+    "selector": "0x14d4a4e8",
+    "inputs": []
+  },
+  {
+    "contract": "SwapSimulator",
+    "source": "SwapSimulator",
+    "name": "UnknownStep",
+    "signature": "UnknownStep()",
+    "selector": "0x0ff6ccae",
+    "inputs": []
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "BadLiquidity",
+    "signature": "BadLiquidity()",
+    "selector": "0xea554ba3",
+    "inputs": []
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "InvalidConfig",
+    "signature": "InvalidConfig()",
+    "selector": "0x35be3ac8",
+    "inputs": []
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "InvalidLaunchMath",
+    "signature": "InvalidLaunchMath()",
+    "selector": "0xae61c112",
+    "inputs": []
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "InvalidMarket",
+    "signature": "InvalidMarket()",
+    "selector": "0x9db8d5b1",
+    "inputs": []
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "OwnableInvalidOwner",
+    "signature": "OwnableInvalidOwner(address)",
+    "selector": "0x1e4fbdf7",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "OwnableUnauthorizedAccount",
+    "signature": "OwnableUnauthorizedAccount(address)",
+    "selector": "0x118cdaa7",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "SafeERC20FailedOperation",
+    "signature": "SafeERC20FailedOperation(address)",
+    "selector": "0x5274afe7",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "ShortSettlement",
+    "signature": "ShortSettlement()",
+    "selector": "0xf5164f9b",
+    "inputs": []
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "Unauthorized",
+    "signature": "Unauthorized()",
+    "selector": "0x82b42900",
+    "inputs": []
+  }
+]

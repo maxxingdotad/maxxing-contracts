@@ -1,0 +1,9 @@
+lib/
+broadcast/
+out/
+cache/
+# Fork rehearsals (script/fork-rehearsal.sh) write their address files here; never real deployments.
+deployments/rehearsal/
+deployments/rehearsal.lock/
+# The markets a canary's activity script made on a test network (script/canary-activity.sh): test data, not a deployment.
+deployments/canary-*.env

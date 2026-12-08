@@ -1,0 +1,15 @@
+[
+  {
+    "type": "function",
+    "name": "wakeModule",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  }
+]

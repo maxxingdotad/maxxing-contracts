@@ -1,0 +1,972 @@
+[
+  {
+    "type": "constructor",
+    "inputs": [
+      {
+        "name": "marketCore_",
+        "type": "address",
+        "internalType": "contract MarketCore"
+      },
+      {
+        "name": "feeLedger_",
+        "type": "address",
+        "internalType": "contract FeeLedger"
+      },
+      {
+        "name": "creatorLock_",
+        "type": "address",
+        "internalType": "contract CreatorLock"
+      },
+      {
+        "name": "takeover_",
+        "type": "address",
+        "internalType": "contract CommunityTakeover"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "type": "function",
+    "name": "MAX_PAGE",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "PROTOCOL_RELEASE",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint8",
+        "internalType": "uint8"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "activeProposals",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "items",
+        "type": "tuple[]",
+        "internalType": "struct ProfileLens.ProposalInfo[]",
+        "components": [
+          {
+            "name": "id",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "token",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "candidate",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "proposer",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "startTime",
+            "type": "uint48",
+            "internalType": "uint48"
+          },
+          {
+            "name": "endTime",
+            "type": "uint48",
+            "internalType": "uint48"
+          },
+          {
+            "name": "eligibleSupply",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "yesVotes",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "noVotes",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "accepted",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "executed",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "canceled",
+            "type": "bool",
+            "internalType": "bool"
+          }
+        ]
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "creatorLock",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract CreatorLock"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "feeLedger",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract FeeLedger"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "holdersPage",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "internalType": "address"
+      },
+      {
+        "name": "offset",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "limit",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "total",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "nextOffset",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "items",
+        "type": "tuple[]",
+        "internalType": "struct ProfileLens.HolderInfo[]",
+        "components": [
+          {
+            "name": "account",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "balance",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "rewardClaimable",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "heldClaimable",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ]
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "marketCore",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract MarketCore"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "marketProfile",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "p",
+        "type": "tuple",
+        "internalType": "struct ProfileLens.MarketProfile",
+        "components": [
+          {
+            "name": "token",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "quote",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "creator",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "module",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "launchTimestamp",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "startCap",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "features",
+            "type": "uint8",
+            "internalType": "uint8"
+          },
+          {
+            "name": "typeId",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "protocolFeeBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "projectFeeBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "marketHook",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "metadataImmutable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "isFullyImmutable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "payoutBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "rewardBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "manager",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "creatorTarget",
+            "type": "uint8",
+            "internalType": "uint8"
+          },
+          {
+            "name": "recipients",
+            "type": "address[]",
+            "internalType": "address[]"
+          },
+          {
+            "name": "recipientShares",
+            "type": "uint16[]",
+            "internalType": "uint16[]"
+          },
+          {
+            "name": "takeoverActive",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "identityHash",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "claimDeadline",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "payoutAccount",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "escrowTotal",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "creatorOwed",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "holderReserve",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "payoutReserve",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "rewardWaiting",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "unsweptProjectFees",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "lockBox",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "lockedAmount",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "lockedClaimed",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "unlockAt",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "vestEnd",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "launchLiquidity",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "activeLockedLiquidity",
+            "type": "uint128",
+            "internalType": "uint128"
+          }
+        ]
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "marketProfiles",
+    "inputs": [
+      {
+        "name": "tokens",
+        "type": "address[]",
+        "internalType": "address[]"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "items",
+        "type": "tuple[]",
+        "internalType": "struct ProfileLens.MarketProfile[]",
+        "components": [
+          {
+            "name": "token",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "quote",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "creator",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "module",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "launchTimestamp",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "startCap",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "features",
+            "type": "uint8",
+            "internalType": "uint8"
+          },
+          {
+            "name": "typeId",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "protocolFeeBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "projectFeeBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "marketHook",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "metadataImmutable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "isFullyImmutable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "payoutBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "rewardBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "manager",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "creatorTarget",
+            "type": "uint8",
+            "internalType": "uint8"
+          },
+          {
+            "name": "recipients",
+            "type": "address[]",
+            "internalType": "address[]"
+          },
+          {
+            "name": "recipientShares",
+            "type": "uint16[]",
+            "internalType": "uint16[]"
+          },
+          {
+            "name": "takeoverActive",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "identityHash",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "claimDeadline",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "payoutAccount",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "escrowTotal",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "creatorOwed",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "holderReserve",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "payoutReserve",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "rewardWaiting",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "unsweptProjectFees",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "lockBox",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "lockedAmount",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "lockedClaimed",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "unlockAt",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "vestEnd",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "launchLiquidity",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "activeLockedLiquidity",
+            "type": "uint128",
+            "internalType": "uint128"
+          }
+        ]
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "marketProfilesPage",
+    "inputs": [
+      {
+        "name": "offset",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "limit",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "descending",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "total",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "nextOffset",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "items",
+        "type": "tuple[]",
+        "internalType": "struct ProfileLens.MarketProfile[]",
+        "components": [
+          {
+            "name": "token",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "quote",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "creator",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "module",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "launchTimestamp",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "startCap",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "features",
+            "type": "uint8",
+            "internalType": "uint8"
+          },
+          {
+            "name": "typeId",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "protocolFeeBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "projectFeeBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "marketHook",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "metadataImmutable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "isFullyImmutable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "payoutBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "rewardBps",
+            "type": "uint16",
+            "internalType": "uint16"
+          },
+          {
+            "name": "manager",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "creatorTarget",
+            "type": "uint8",
+            "internalType": "uint8"
+          },
+          {
+            "name": "recipients",
+            "type": "address[]",
+            "internalType": "address[]"
+          },
+          {
+            "name": "recipientShares",
+            "type": "uint16[]",
+            "internalType": "uint16[]"
+          },
+          {
+            "name": "takeoverActive",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "identityHash",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "claimDeadline",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "payoutAccount",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "escrowTotal",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "creatorOwed",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "holderReserve",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "payoutReserve",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "rewardWaiting",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "unsweptProjectFees",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "lockBox",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "lockedAmount",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "lockedClaimed",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "unlockAt",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "vestEnd",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "launchLiquidity",
+            "type": "uint128",
+            "internalType": "uint128"
+          },
+          {
+            "name": "activeLockedLiquidity",
+            "type": "uint128",
+            "internalType": "uint128"
+          }
+        ]
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "proposalsPage",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "internalType": "address"
+      },
+      {
+        "name": "offset",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "limit",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "total",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "nextOffset",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "items",
+        "type": "tuple[]",
+        "internalType": "struct ProfileLens.ProposalInfo[]",
+        "components": [
+          {
+            "name": "id",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "token",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "candidate",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "proposer",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "startTime",
+            "type": "uint48",
+            "internalType": "uint48"
+          },
+          {
+            "name": "endTime",
+            "type": "uint48",
+            "internalType": "uint48"
+          },
+          {
+            "name": "eligibleSupply",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "yesVotes",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "noVotes",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "accepted",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "executed",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "canceled",
+            "type": "bool",
+            "internalType": "bool"
+          }
+        ]
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "takeover",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract CommunityTakeover"
+      }
+    ],
+    "stateMutability": "view"
+  }
+]

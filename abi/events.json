@@ -1,0 +1,2125 @@
+[
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "Accepted",
+    "signature": "Accepted(uint256,address)",
+    "topic": "0xec4eee35e0123e111ca1e78b349d631065c4e0d60bd85b917217cdf2fc749dd1",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "candidate",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "Canceled",
+    "signature": "Canceled(uint256)",
+    "topic": "0x829a8683c544ad289ce92d3ce06e9ebad69b18a6916e60ec766c2c217461d8e9",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "Executed",
+    "signature": "Executed(uint256,address,address)",
+    "topic": "0x8d7568d19796d40c523d3918bd0954a72d4f35117db7ed085e813aa2dfe74016",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "manager",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "Proposed",
+    "signature": "Proposed(uint256,address,address,address,uint48,uint48)",
+    "topic": "0xfe80060673c9e98d45c7796683737d230e111c7db882b8c0828c5bd4ea89a0ae",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "candidate",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "proposer",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "startTime",
+        "type": "uint48",
+        "indexed": false
+      },
+      {
+        "name": "endTime",
+        "type": "uint48",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "Voted",
+    "signature": "Voted(uint256,address,bool,uint256)",
+    "topic": "0x7c2de587c00d75474a0c6c6fa96fd3b45dc974cd4e8a75f712bb84c950dce1b5",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "voter",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "support",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "CommunityTakeover",
+    "source": "CommunityTakeover",
+    "name": "Withdrawn",
+    "signature": "Withdrawn(uint256,address,uint256)",
+    "topic": "0xcf7d23a3cbe4e8b36ff82fd1b05b1b17373dc7804b4ebbd6e2356716ef202372",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "voter",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "LockClaimed",
+    "signature": "LockClaimed(address,address,uint256)",
+    "topic": "0x4ac514435f0d542858cb6e4f866dec70bc1c35b4e99b23a77e64ce94029a3717",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "Locked",
+    "signature": "Locked(address,address,address,uint256,uint64,uint64)",
+    "topic": "0xcf56ddc39a97e4709cb8765a8f946d4f0380be69cad19e4df63edf85452ae008",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "box",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "unlockAt",
+        "type": "uint64",
+        "indexed": false
+      },
+      {
+        "name": "vestEnd",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "CreatorLock",
+    "source": "CreatorLock",
+    "name": "LockRewardClaimed",
+    "signature": "LockRewardClaimed(address,address,address,uint256)",
+    "topic": "0xae1a5f03e37b500e3f432e90b835a6016a96980fffaf050bb80b531c55d80099",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "asset",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "ModuleCallbackFailed",
+    "signature": "ModuleCallbackFailed(address,address)",
+    "topic": "0xee4647a9d824545f88c9349946304d21a3b10bede763b1b6c1b2947f3c3a4e42",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "ProjectFeePaid",
+    "signature": "ProjectFeePaid(address,address,address,uint256)",
+    "topic": "0x263462f2b3490fa18a1e494853bb8e99396d9963a8186c4c0dd2064684b565e1",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "QuoteClaimed",
+    "signature": "QuoteClaimed(address,address,address,uint256)",
+    "topic": "0x7fa31dfa9bfbb297c416504ef40c11d072806d54a7b7ebb2c3e9b390abb1181a",
+    "inputs": [
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "beneficiary",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "ReferralsCredited",
+    "signature": "ReferralsCredited(address,address,address,address,address,address,uint256,uint256,uint256)",
+    "topic": "0x975c9205c36d5d2805a1ab7ca90e5af32815eb198a3acd8bfcacbf51fb56feeb",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "trader",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "l1",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "l2",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "l3",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "amount1",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "amount2",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "amount3",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "ReferralSplitSet",
+    "signature": "ReferralSplitSet(uint16,uint16,uint16)",
+    "topic": "0x603402f00ea442ef186ed3bb2d213371fb634ffbc3cabcb1a37f51f36b7aafa0",
+    "inputs": [
+      {
+        "name": "shareBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "level1Bps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "level2Bps",
+        "type": "uint16",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "FeeLedger",
+    "source": "FeeLedger",
+    "name": "TreasurySet",
+    "signature": "TreasurySet(address)",
+    "topic": "0x3c864541ef71378c6229510ed90f376565ee42d9c5e0904a984a9e863e6db44f",
+    "inputs": [
+      {
+        "name": "treasury",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "HolderPayoutMinimumSet",
+    "signature": "HolderPayoutMinimumSet(uint256)",
+    "topic": "0xa4cda36bbb0c68069f1bd11ffbe1dfa2a705234129a160096531879686eaa68f",
+    "inputs": [
+      {
+        "name": "usd",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "Launch",
+    "signature": "Launch(address,address,bytes32,string,string,string,address,address,address,bytes32,uint16,uint16,uint256,uint256,uint160)",
+    "topic": "0xddcf706246b95e21f5614155d01da8ce7c80e20b657712da502285fab70930b4",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "marketId",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "indexed": false
+      },
+      {
+        "name": "symbol",
+        "type": "string",
+        "indexed": false
+      },
+      {
+        "name": "metadataURI",
+        "type": "string",
+        "indexed": false
+      },
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "adapter",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "typeId",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "protocolFeeBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "projectFeeBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "startingMarketCapUsd",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "startCap",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "initialSqrtPriceX96",
+        "type": "uint160",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "LaunchesPausedSet",
+    "signature": "LaunchesPausedSet(bool)",
+    "topic": "0x733362bf42469a9435eaf1583184809632168c04df095ada3b2fde36e61058b2",
+    "inputs": [
+      {
+        "name": "paused",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "NoCreatorFeeProtocolFeeSet",
+    "signature": "NoCreatorFeeProtocolFeeSet(uint16)",
+    "topic": "0x2b7673d44952d34c8e413ff5935cf91588b902ade00ac6802b858ee08369df4f",
+    "inputs": [
+      {
+        "name": "bps",
+        "type": "uint16",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "LaunchFactory",
+    "source": "LaunchFactory",
+    "name": "PveSignerSet",
+    "signature": "PveSignerSet(address)",
+    "topic": "0x6c6c32b20a386c2aa610026bae8c3cb292bf7cfcf8833dfcd422f6ea1e94f33c",
+    "inputs": [
+      {
+        "name": "signer",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "AdapterSet",
+    "signature": "AdapterSet(bytes32,address)",
+    "topic": "0x3b47bb87ba19aff1d2e33a9a2a80833153f71de08be9168be2e127c4f2b52586",
+    "inputs": [
+      {
+        "name": "adapterId",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "adapter",
+        "type": "address",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "MarketHookSet",
+    "signature": "MarketHookSet(address,bool)",
+    "topic": "0x0ef5bd1553e84f374360586f9ac78fff2a1d3246fbbac56133dbe0597353150b",
+    "inputs": [
+      {
+        "name": "marketHook",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "approved",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "OpenQuotesSet",
+    "signature": "OpenQuotesSet(bool)",
+    "topic": "0xc2da87ec05f192750b8aff90191f0c2044b25cb058f2d91a7671f78fdadb5e4f",
+    "inputs": [
+      {
+        "name": "open",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "QuoteDenied",
+    "signature": "QuoteDenied(address,bool)",
+    "topic": "0xe3aa2ec3d490a382d2afb706a72129bddc444db79f76bd0ecfb26755ad5b8775",
+    "inputs": [
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "denied",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "QuoteListed",
+    "signature": "QuoteListed(address,bool)",
+    "topic": "0xa10fa682766af3b54ef24876f680cf4a61eee9d8cce648f150111f31d889f669",
+    "inputs": [
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "listed",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "LaunchRegistry",
+    "source": "LaunchRegistry",
+    "name": "TokenTypeSet",
+    "signature": "TokenTypeSet(bytes32,address,uint16,uint8,uint8,bool,bool,address)",
+    "topic": "0xcce54292c6771a283f362a24a24bce113d84c1032f6ed44100e863c7bf5142fa",
+    "inputs": [
+      {
+        "name": "typeId",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "moduleImplementation",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "protocolFeeBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "projectFeeMask",
+        "type": "uint8",
+        "indexed": false
+      },
+      {
+        "name": "tokenKind",
+        "type": "uint8",
+        "indexed": false
+      },
+      {
+        "name": "ownerOnly",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "enabled",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "tokenDeployer",
+        "type": "address",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "AutoPayFailed",
+    "signature": "AutoPayFailed(address,address,address,uint256)",
+    "topic": "0x10f92bce59541f26f3d5340c3eaef17aa12c8832978e7995f5d0212664cdc066",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "asset",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "CreatorPaid",
+    "signature": "CreatorPaid(address,address,uint256)",
+    "topic": "0x3659e7fe852ba36408424c35e6422879f7a37b1f228466f2e2741ed87e686897",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "payoutAccount",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "CreatorTargetChanged",
+    "signature": "CreatorTargetChanged(address,uint8,address[],uint16[])",
+    "topic": "0x078de8d06e6f172e5fb398a9f4897b59dbf9de48fd7bcecd5065503b363b328f",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "target",
+        "type": "uint8",
+        "indexed": false
+      },
+      {
+        "name": "recipients",
+        "type": "address[]",
+        "indexed": false
+      },
+      {
+        "name": "shares",
+        "type": "uint16[]",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "FeesHeld",
+    "signature": "FeesHeld(address,uint256,uint64)",
+    "topic": "0xf9494326cb971ec70c449bddf8cc8d97c7d032246bf0ee725dfe4dd859b72dff",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "deadline",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "HoldersPaid",
+    "signature": "HoldersPaid(address,address,address[],uint256[])",
+    "topic": "0xa4746893fefa22db2795c829560b2094faf4939f39a712388e31a48e6132fd73",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "asset",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "accounts",
+        "type": "address[]",
+        "indexed": false
+      },
+      {
+        "name": "amounts",
+        "type": "uint256[]",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "ManagerChanged",
+    "signature": "ManagerChanged(address,address,address)",
+    "topic": "0xa3acc959131b0e11315ec6833e1531474ab09aa5289c064dffc302a51b7a9dd5",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "previous",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "next",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "MarketConfigured",
+    "signature": "MarketConfigured(address,address,address,uint16,uint16,uint8,address[],uint16[],bytes32,uint64)",
+    "topic": "0xd56b03d20a80d5147304c929eda7e3fd2c478037019ec58e073ccea210c1630b",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "manager",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "payoutBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "rewardBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "creatorTarget",
+        "type": "uint8",
+        "indexed": false
+      },
+      {
+        "name": "recipients",
+        "type": "address[]",
+        "indexed": false
+      },
+      {
+        "name": "shares",
+        "type": "uint16[]",
+        "indexed": false
+      },
+      {
+        "name": "identityHash",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "claimDeadline",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "MarketRegistered",
+    "signature": "MarketRegistered(address,address,address,bytes32,address,address,address,uint16,uint16,bytes32,uint256,uint256)",
+    "topic": "0x6142378c3dfbbaafe4f1f6e8f1a710270663edff97ecac9427b336ade1cf2efb",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "marketId",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "adapter",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "marketHook",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "protocolFeeBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "projectFeeBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "typeId",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "startingMarketCapUsd",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "startCap",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "PayoutAccountVerified",
+    "signature": "PayoutAccountVerified(address,address,uint256)",
+    "topic": "0x132e3e66000178d3cf39b979c36c001984f03a739c29b44e189e442b45645144",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "payoutAccount",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "verificationNonce",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "PayoutPaid",
+    "signature": "PayoutPaid(address,address,address,uint256)",
+    "topic": "0xbb2a3c2f4429ed6bb061f142486846fc7eabfb3a6b4b0ca895a1e0081c55bd03",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "recipient",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketCore",
+    "source": "MarketCore",
+    "name": "RegistrarSet",
+    "signature": "RegistrarSet(address,bool)",
+    "topic": "0xb5e93f625be9cf4b25a2f505df040e38bd35ed584b62730dd64b7eaf145e8c6e",
+    "inputs": [
+      {
+        "name": "registrar",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "allowed",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketModule",
+    "source": "MarketModule",
+    "name": "VerifierUpdated",
+    "signature": "VerifierUpdated(address,address)",
+    "topic": "0x0243549a92b2412f7a3caf7a2e56d65b8821b91345363faa5f57195384065fcc",
+    "inputs": [
+      {
+        "name": "previous",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "next",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "Approval",
+    "signature": "Approval(address,address,uint256)",
+    "topic": "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "spender",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "EIP712DomainChanged",
+    "signature": "EIP712DomainChanged()",
+    "topic": "0x0a6387c9ea3628b88a633bb4f3b151770f70085117a15f9bf3787cda53f13d31",
+    "inputs": []
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "HolderIndexed",
+    "signature": "HolderIndexed(address,uint256)",
+    "topic": "0x4d5428df6afa6c19ba1ad5b65ccb4a291cb51286e61e0c9734768cbaff8aafa2",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "index",
+        "type": "uint256",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "HolderRemoved",
+    "signature": "HolderRemoved(address,uint256)",
+    "topic": "0x2ab8ee9b8d558a657be247b61aa842a72bfff355bd960cdfde53ac07d5abbb42",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "index",
+        "type": "uint256",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "Initialized",
+    "signature": "Initialized(uint64)",
+    "topic": "0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2",
+    "inputs": [
+      {
+        "name": "version",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "ModuleSet",
+    "signature": "ModuleSet(address)",
+    "topic": "0x5df2d7b690901dd31a0a2d2e8e14ad12574f43347ebdcfbfc386886588f7c4f0",
+    "inputs": [
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "PayoutRecorded",
+    "signature": "PayoutRecorded(uint8,address,uint256)",
+    "topic": "0xb690d60001f0f301ce4ea483414cf9b84e64e355f44bd0e3d88a9190459f2a30",
+    "inputs": [
+      {
+        "name": "stream",
+        "type": "uint8",
+        "indexed": true
+      },
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "RewardsActivated",
+    "signature": "RewardsActivated(uint256)",
+    "topic": "0x6b20d2385070e9730959ebb8fc058aaac6e40a8821891623fe2c06de8d0ebcb3",
+    "inputs": [
+      {
+        "name": "eligibleSupply",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "RewardsDistributed",
+    "signature": "RewardsDistributed(uint8,uint256,uint256)",
+    "topic": "0xf6386a1d251141cfd2a6deda788c887394a348909c80098adcbf9005afb78e3d",
+    "inputs": [
+      {
+        "name": "stream",
+        "type": "uint8",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "eligibleSupply",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MarketToken",
+    "source": "MarketToken",
+    "name": "Transfer",
+    "signature": "Transfer(address,address,uint256)",
+    "topic": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+    "inputs": [
+      {
+        "name": "from",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "Buy",
+    "signature": "Buy(address,address,address,bytes32,uint256,uint256,uint256,uint256,uint160)",
+    "topic": "0x18c9168c9dddee6709a44a4f012bebeb9a0a5c661a4da6788a23e43d94819772",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "trader",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "referrer",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "marketId",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "quoteIn",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "tokensOut",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "platformFee",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "projectFee",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "sqrtPriceX96",
+        "type": "uint160",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "JobFailed",
+    "signature": "JobFailed(address)",
+    "topic": "0x746a12d175d8991fbe583ae607627c11f88c91fb94d1a8bf867c2155fe688d50",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "PoolRegistered",
+    "signature": "PoolRegistered(address,bytes32,address)",
+    "topic": "0x3e068be26a6a9768f8745c262761514eec177d9f296b4ddabc83530c8d9fc8b8",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "marketId",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "Sell",
+    "signature": "Sell(address,address,address,bytes32,uint256,uint256,uint256,uint256,uint160)",
+    "topic": "0x1806ca8031e429cfd38276c6991f079437cbe504f5a2e5ac734af59efab572b6",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "trader",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "referrer",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "marketId",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "tokensIn",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "quoteOut",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "platformFee",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "projectFee",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "sqrtPriceX96",
+        "type": "uint160",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingHook",
+    "source": "MaxxingHook",
+    "name": "TrustedRouterSet",
+    "signature": "TrustedRouterSet(address,bool)",
+    "topic": "0xf03b9904b8234e041267377d7a55ddb345d1ee737d0116a2e621e3a5fad07a7d",
+    "inputs": [
+      {
+        "name": "router",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "trusted",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "EIP712DomainChanged",
+    "signature": "EIP712DomainChanged()",
+    "topic": "0x0a6387c9ea3628b88a633bb4f3b151770f70085117a15f9bf3787cda53f13d31",
+    "inputs": []
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "LaunchAndBuy",
+    "signature": "LaunchAndBuy(address,address,uint256,uint256)",
+    "topic": "0x09112f60802ae29f3313ed955c47778a9ec922c070ef33e56bb5fa5baaaf93e1",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "quoteSpent",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "tokensOut",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "MaxxingRouter",
+    "source": "MaxxingRouter",
+    "name": "OrdersCancelled",
+    "signature": "OrdersCancelled(address,uint256)",
+    "topic": "0x9d23a85bccd8771eaa05de0ea08299f35e115659a369510a163f90c3cc506e8e",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "nextNonce",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "FallbackRateSet",
+    "signature": "FallbackRateSet(address,uint256)",
+    "topic": "0x66fad3b89edf806b4b8a591b9593813b2cae8ac1cb1a2fff70cd7c2c6ed39c1a",
+    "inputs": [
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "quotePerUsd",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "MinDepthUsdSet",
+    "signature": "MinDepthUsdSet(uint256)",
+    "topic": "0x320f7f8018204566c652772461a138f7337c6ef16638420dcaba5cc66cde6ca9",
+    "inputs": [
+      {
+        "name": "minDepthUsd",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "MinLiquiditySet",
+    "signature": "MinLiquiditySet(uint128)",
+    "topic": "0xd4cde4fcee778a22fd79582860581a0b5874bb02d3704f402c8a6868d7335387",
+    "inputs": [
+      {
+        "name": "minLiquidity",
+        "type": "uint128",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "PoolDiscoveryValuation",
+    "source": "PoolDiscoveryValuation",
+    "name": "V3Configured",
+    "signature": "V3Configured(address,address)",
+    "topic": "0x2ac3b60cb1572f2ae2035f5d669464082d1cdc88bf9cb154c05d5f851adae7e9",
+    "inputs": [
+      {
+        "name": "factory",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "weth",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "Approval",
+    "signature": "Approval(address,address,uint256)",
+    "topic": "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "spender",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "EIP712DomainChanged",
+    "signature": "EIP712DomainChanged()",
+    "topic": "0x0a6387c9ea3628b88a633bb4f3b151770f70085117a15f9bf3787cda53f13d31",
+    "inputs": []
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "EnforcedOptionSet",
+    "signature": "EnforcedOptionSet((uint32,uint16,bytes)[])",
+    "topic": "0xbe4864a8e820971c0247f5992e2da559595f7bf076a21cb5928d443d2a13b674",
+    "inputs": [
+      {
+        "name": "_enforcedOptions",
+        "type": "(uint32,uint16,bytes)[]",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "HolderIndexed",
+    "signature": "HolderIndexed(address,uint256)",
+    "topic": "0x4d5428df6afa6c19ba1ad5b65ccb4a291cb51286e61e0c9734768cbaff8aafa2",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "index",
+        "type": "uint256",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "HolderRemoved",
+    "signature": "HolderRemoved(address,uint256)",
+    "topic": "0x2ab8ee9b8d558a657be247b61aa842a72bfff355bd960cdfde53ac07d5abbb42",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "index",
+        "type": "uint256",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "Initialized",
+    "signature": "Initialized(uint64)",
+    "topic": "0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2",
+    "inputs": [
+      {
+        "name": "version",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "ModuleSet",
+    "signature": "ModuleSet(address)",
+    "topic": "0x5df2d7b690901dd31a0a2d2e8e14ad12574f43347ebdcfbfc386886588f7c4f0",
+    "inputs": [
+      {
+        "name": "module",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "MsgInspectorSet",
+    "signature": "MsgInspectorSet(address)",
+    "topic": "0xf0be4f1e87349231d80c36b33f9e8639658eeaf474014dee15a3e6a4d4414197",
+    "inputs": [
+      {
+        "name": "inspector",
+        "type": "address",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OFTReceived",
+    "signature": "OFTReceived(bytes32,uint32,address,uint256)",
+    "topic": "0xefed6d3500546b29533b128a29e3a94d70788727f0507505ac12eaf2e578fd9c",
+    "inputs": [
+      {
+        "name": "guid",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "srcEid",
+        "type": "uint32",
+        "indexed": false
+      },
+      {
+        "name": "toAddress",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amountReceivedLD",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OFTSent",
+    "signature": "OFTSent(bytes32,uint32,address,uint256,uint256)",
+    "topic": "0x85496b760a4b7f8d66384b9df21b381f5d1b1e79f229a47aaf4c232edc2fe59a",
+    "inputs": [
+      {
+        "name": "guid",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "dstEid",
+        "type": "uint32",
+        "indexed": false
+      },
+      {
+        "name": "fromAddress",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amountSentLD",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "amountReceivedLD",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "PayoutRecorded",
+    "signature": "PayoutRecorded(uint8,address,uint256)",
+    "topic": "0xb690d60001f0f301ce4ea483414cf9b84e64e355f44bd0e3d88a9190459f2a30",
+    "inputs": [
+      {
+        "name": "stream",
+        "type": "uint8",
+        "indexed": true
+      },
+      {
+        "name": "account",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "PeerSet",
+    "signature": "PeerSet(uint32,bytes32)",
+    "topic": "0x238399d427b947898edb290f5ff0f9109849b1c3ba196a42e35f00c50a54b98b",
+    "inputs": [
+      {
+        "name": "eid",
+        "type": "uint32",
+        "indexed": false
+      },
+      {
+        "name": "peer",
+        "type": "bytes32",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "PreCrimeSet",
+    "signature": "PreCrimeSet(address)",
+    "topic": "0xd48d879cef83a1c0bdda516f27b13ddb1b3f8bbac1c9e1511bb2a659c2427760",
+    "inputs": [
+      {
+        "name": "preCrimeAddress",
+        "type": "address",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "RewardsActivated",
+    "signature": "RewardsActivated(uint256)",
+    "topic": "0x6b20d2385070e9730959ebb8fc058aaac6e40a8821891623fe2c06de8d0ebcb3",
+    "inputs": [
+      {
+        "name": "eligibleSupply",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "RewardsDistributed",
+    "signature": "RewardsDistributed(uint8,uint256,uint256)",
+    "topic": "0xf6386a1d251141cfd2a6deda788c887394a348909c80098adcbf9005afb78e3d",
+    "inputs": [
+      {
+        "name": "stream",
+        "type": "uint8",
+        "indexed": true
+      },
+      {
+        "name": "amount",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "eligibleSupply",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PvEToken",
+    "source": "PvEToken",
+    "name": "Transfer",
+    "signature": "Transfer(address,address,uint256)",
+    "topic": "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+    "inputs": [
+      {
+        "name": "from",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "value",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "PveTokenDeployer",
+    "source": "PveTokenDeployer",
+    "name": "PveTokenDeployed",
+    "signature": "PveTokenDeployed(address,uint256)",
+    "topic": "0x8d5ad2ea328bd002421f16bf5d7f60537ee7448de03bdbb0e63849b324319f46",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "chainCount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "AuthorizedBinderSet",
+    "signature": "AuthorizedBinderSet(address,bool)",
+    "topic": "0x520708c565b799a8ff3b937b82c119829499c27d383ec268d9f2ded6a88d9ad8",
+    "inputs": [
+      {
+        "name": "binder",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "authorized",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "ReferralRegistry",
+    "source": "ReferralRegistry",
+    "name": "ReferralBound",
+    "signature": "ReferralBound(address,address)",
+    "topic": "0x8ceb585bfbbc2a8c702024b1d2f212e7ba1caff58b232f071b023d184997b111",
+    "inputs": [
+      {
+        "name": "trader",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "referrer",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "LaunchMarketCreated",
+    "signature": "LaunchMarketCreated(address,bytes32,address,uint256,uint128,uint160,int24,int24)",
+    "topic": "0xb00d7f4b33c169455614a79db7cb2f4e11ec054d04b58d5e2b947d6f40c3ad27",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "marketId",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "quote",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "startCap",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "launchLiquidity",
+        "type": "uint128",
+        "indexed": false
+      },
+      {
+        "name": "initialSqrtPriceX96",
+        "type": "uint160",
+        "indexed": false
+      },
+      {
+        "name": "tickLower",
+        "type": "int24",
+        "indexed": false
+      },
+      {
+        "name": "tickUpper",
+        "type": "int24",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "contract": "UniswapV4Adapter",
+    "source": "UniswapV4Adapter",
+    "name": "OwnershipTransferred",
+    "signature": "OwnershipTransferred(address,address)",
+    "topic": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  }
+]
