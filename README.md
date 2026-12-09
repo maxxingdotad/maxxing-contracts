@@ -1,7 +1,5 @@
 # MAXXING contracts
 
-[![Contracts](https://github.com/maxxingdotad/maxxing-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/maxxingdotad/maxxing-contracts/actions/workflows/ci.yml)
-
 The smart contracts of MAXXING token markets on EVM chains. This repository is public so that anyone can read the code, build it,
 run its tests and check that the code at a deployed address is built from this source.
 
