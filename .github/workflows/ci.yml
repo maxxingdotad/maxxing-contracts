@@ -25,12 +25,18 @@ jobs:
       - name: Build, every contract within the size limit
         run: forge build src --sizes && node script/check-sizes.mjs
 
+  # Compiling every test at once with the IR optimizer needs more memory than one runner has, so each folder of tests runs in
+  # its own job and compiles only what it uses. Fork tests (*.fork.t.sol) need a live RPC and skip here.
   test:
+    name: test (${{ matrix.suite }})
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [root, attack, fuzz, launch, lens, module, omni, swap, takeover, token]
     steps:
       - uses: actions/checkout@v4
-      # Compiling every test with the IR optimizer needs more memory than the runner has; swap keeps it from being killed.
       - name: Add swap
         run: |
           sudo swapoff -a
@@ -47,7 +53,14 @@ jobs:
           node-version: 22
       - name: Install pinned dependencies
         run: bash script/install-deps.sh
-      - name: Build tests
-        run: forge build
       - name: Tests
-        run: forge test
+        run: |
+          fork="test/**/*.fork.t.sol"
+          if [ "${{ matrix.suite }}" = root ]; then
+            # In these patterns * also matches folders, so the root job leaves out every folder that has its own job.
+            folders="attack fuzz launch lens module omni swap takeover token"
+            skip="{$(for f in $folders; do printf 'test/suite/%s/**,' "$f"; done)$fork}"
+            forge test --match-path "test/suite/*.t.sol" --no-match-path "$skip"
+          else
+            forge test --match-path "test/suite/${{ matrix.suite }}/**" --no-match-path "$fork"
+          fi
