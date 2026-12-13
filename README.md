@@ -150,4 +150,4 @@ See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
 
 ## License
 
-[MIT](LICENSE).
+[MIT](LICENSE). "MAXXING" and the MAXXING logo are trademarks and are not licensed by it.
